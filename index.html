@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pokemon Finder</title>
+    <link rel="stylesheet" href="poke.css" />
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Pokemon Finder</h1>
+
+        <form class="formulario" id="form-busqueda">
+            <label for="campo-busqueda">Nombre o numero del Pokemon</label>
+            <input id="campo-busqueda"
+                   class="campo-busqueda"
+                   type="text"
+                   placeholder="Ej: pikachu o 25"
+                   autocomplete="off" />
+            <button id="boton-buscar" class="boton-buscar" type="submit">
+                Buscar
+            </button>
+        </form>
+
+        <section class="seccion-pokemon" id="resultado">
+            <p>Escribe un nombre o numero y presiona el botton Buscar.</p>
+        </section>
+
+        <section class="historial">
+            <h2>Historial de busquedas</h2>
+            <ul id="historial-lista"></ul>
+        </section>
+    </main>
+
+    <script src="poke.js"></script>
+</body>
+</html>
